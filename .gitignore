@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+# Source reconstructions for tools/circuit (see README): other people's data, fetched locally.
+refs/
+# Intermediate outputs of the build tools.
+build/

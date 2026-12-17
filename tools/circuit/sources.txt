@@ -1,0 +1,94 @@
+# Source reconstructions read by build_circuit.py, relative to refs/.
+
+# Park et al. 2025 Dendritome MSNs, NeuroMorpho.Org archive Yang_XW (CC BY 4.0): NMO id, file
+dendritome/swc/0082_10-3_30x_02B_xyz-1381-5637-324.swc  NMO_304613
+dendritome/swc/0391_10-3_30x_03B_xyz-6606-7079-284.swc  NMO_304616
+dendritome/swc/450_07-1_30x_03A_xyz-10895-5281-367.swc  NMO_304643
+dendritome/swc/301_07-1_30x_02B_xyz-3670-9146-275.swc  NMO_306762
+dendritome/swc/0062_10-3_30x_02A_xyz-10429-5521-313.swc  NMO_303658
+dendritome/swc/0131_10-3_30x_02B_xyz-4588-5569-122.swc  NMO_303803
+dendritome/swc/053_08-1_30x_02B_xyz-7491-6388-182.swc  NMO_304222
+dendritome/swc/313_07-1_30x_02B_xyz-5046-6069-328.swc  NMO_306243
+dendritome/swc/304_07-1_30x_02B_xyz-3912-4231-200.swc  NMO_306846
+dendritome/swc/h15-1_01_xyz-7968-4912-265.swc  NMO_304255
+dendritome/swc/0068_10-3_30x_02A_xyz-10952-8567-390.swc  NMO_306450
+dendritome/swc/296_07-1_30x_02B_xyz-3306-4033-242.swc  NMO_304263
+dendritome/swc/0130_10-3_30x_02B_xyz-4525-5546-254.swc  NMO_303842
+dendritome/swc/427_07-1_30x_03A_xyz-9708-6374-223.swc  NMO_304708
+dendritome/swc/404_07-1_30x_03A_xyz-7986-5347-310.swc  NMO_304631
+dendritome/swc/0055_10-3_30x_02A_xyz-10004-6414-193.swc  NMO_303937
+
+# Yang-lab striatal PV and SST interneurons, NeuroMorpho.Org archive Yang_XW (CC BY 4.0)
+yang-interneurons/2020-03-11_10-36-30PV-MORF3MJ01-4V5-647PV488-30x02Str01.swc  NMO_159786
+yang-interneurons/2020-03-11_13-01-38SST-MORF3Mb01-1V5-647SST488-30x02Str_a.swc  NMO_159778
+yang-interneurons/2020-03-11_13-01-38SST-MORF3Mb01-1V5-647SST488-30x02Str_c.swc  NMO_159893
+
+# Cholinergic interneuron, Hjorth et al. 2020, EBRAINS (KG 10.25493/adrk-vjp, CC BY-SA 4.0)
+ebrains-striatum/swc/str-chin-sbj4-170614_cell6-v20200221/17JUL301751_170614_no6_MD_cell_1_x63-cor-rep-res5.swc
+
+# SEU-ALLEN full reconstructions (Peng et al. 2021), via NeuroXiv: the MSN-like axons the build keeps,
+# in the order it reads them
+seu-allen/ventral/SEU-ALLEN_full_18452_4126_x15225_y20986_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18453_3766_x16118_y20931_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18453_3796_x16246_y20830_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18453_3810_x16082_y20891_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18457_00108_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18457_00133_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18458_00500_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18458_00502_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18464_00108_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18465_00203_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18465_00204_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18465_00206_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18465_00207_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_18465_00209_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_191801_3966_x14363_y10542_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_pre_182712_00004_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_pre_18464_00180_CCFv3.swc
+seu-allen/ventral/SEU-ALLEN_full_pre_18464_00182_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17302_00027_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17302_00031_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17302_00097_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17545_00124_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17781_5361_x17741_y11849_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17787_00007_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_17787_00013_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18454_00018_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18454_00021_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18454_00024_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18455_00031_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18455_00135_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18455_00240_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18457_00030_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18457_00038_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18457_00076_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18457_00080_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18457_00139_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18458_00353_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18458_00386_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18458_00488_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18462_00007_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18462_00038_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18463_00007_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18463_00011_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18463_00019_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18463_00020_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18463_00021_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18464_00016_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18464_00061_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18464_00088_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18464_00153_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18464_00163_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00001_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00011_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00015_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00028_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00037_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00159_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00161_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00264_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18465_00283_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_18867_4724_x12558_y16835_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_pre_18464_00086_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_pre_18464_00087_CCFv3.swc
+seu-allen/caudoputamen/SEU-ALLEN_full_pre_18464_00163_CCFv3.swc

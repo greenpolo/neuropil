@@ -1,0 +1,17 @@
+{
+  "name": "neuropil",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A patch of nucleus accumbens under a simulated microscope, rendered live in the browser with WebGL2.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}
